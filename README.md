@@ -12,7 +12,7 @@ Daarnaast: vijf moeilijkheidsgraden (van *Niveautje BOB* tot *Kater-garantie*), 
 
 ## Downloaden en installeren
 
-> **Status:** testversie 0.2.2 staat onder [Releases](https://github.com/GosseVledder/Balls/releases/latest). Het spel is speelbaar; er volgen nog verbeteringen.
+> **Status:** testversie 0.2.3 staat onder [Releases](https://github.com/GosseVledder/Balls/releases/latest). Het spel is speelbaar; er volgen nog verbeteringen.
 
 1. Open op je Android-toestel (Android 8.0 of nieuwer) de pagina [Releases](https://github.com/GosseVledder/Balls/releases/latest).
 2. Download het bestand `Balls-<versie>.apk`.
